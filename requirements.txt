@@ -1,0 +1,8 @@
+streamlit
+youtube-transcript-api
+sentence-transformers
+torchvision
+faiss-cpu
+numpy
+python-dotenv
+requests
